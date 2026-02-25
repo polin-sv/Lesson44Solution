@@ -7,7 +7,7 @@ void print(string s) {
 void init_random(int array[DEFAULT_SIZE], int length, int a, int b) {
 	for (int i = 0; i < length; i++)
 	{
-		array[1] = rand() % (b - a + 1) + a;
+		array[i] = rand() % (b - a + 1) + a;
 	}
 }
 
